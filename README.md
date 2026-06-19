@@ -7,17 +7,18 @@ Este projeto permite unir e dividir arquivos PDF usando Python.
 - Divide um PDF específico da pasta em arquivos menores, por página ou por intervalo de páginas.
 
 ## Como usar
-1. Coloque os arquivos PDF dentro da pasta `arquivos`.
-2. Abra um terminal na pasta do projeto.
-3. Instale a dependência:
+1. pip install -r requirements.txt (para baixar tudo que é necessário para o uso)
+2. Coloque os arquivos PDF dentro da pasta `arquivos`.
+3. Abra um terminal na pasta do projeto.
+4. Instale a dependência:
    ```bash
    pip install pypdf2
    ```
-4. Execute o script:
+5. Execute o script:
    ```bash
    python "projeto .py"
    ```
-5. Escolha a opção desejada no menu:
+6. Escolha a opção desejada no menu:
    - `1` — unir PDFs
    - `2` — dividir um PDF
 
@@ -37,9 +38,4 @@ Este projeto permite unir e dividir arquivos PDF usando Python.
    git remote add origin <URL-do-repositório>
    git push -u origin main
    ```
-3. No GitHub, atualize o README e adicione imagens ou exemplos se desejar.
-
-## Dica para portfólio
-- Use este projeto como exemplo de automação.
-- Explique o que faz, a tecnologia usada e o resultado esperado.
-- Atualize o README com capturas de tela ou exemplos de uso, se quiser.
+ 
