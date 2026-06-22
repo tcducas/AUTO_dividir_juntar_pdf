@@ -11,8 +11,7 @@ Este projeto permite unir e dividir arquivos PDF usando Python.
 2. Coloque os arquivos PDF dentro da pasta `arquivos`.
 3. Abra um terminal na pasta do projeto.
 4. Instale a dependência:
-   ```bash
-   pip install pypdf2
+   ```bash pip install -r requirements.txt 
    ```
 5. Execute o script:
    ```bash
